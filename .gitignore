@@ -8,3 +8,6 @@ venv/
 Thumbs.db
 ~$*
 .ipynb_checkpoints/
+
+# Regenerable via: cd code && python run_all.py
+outputs/
